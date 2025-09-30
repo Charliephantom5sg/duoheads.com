@@ -161,7 +161,7 @@ export function ForestLayout({ children }: ForestLayoutProps) {
       <footer className="bg-gray-900 dark:bg-black text-white py-16">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
-            <div>
+            <div className="flex flex-col items-center text-center">
               <div className="flex flex-col items-center mb-4">
                 <Image src="/logo.png" alt="Duoheads Logo" width={64} height={64} />
                 <span className="text-xl font-bold mt-2">Duoheads</span>
